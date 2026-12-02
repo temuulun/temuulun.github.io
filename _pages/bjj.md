@@ -47,9 +47,9 @@ _styles: >
     <div class="col-sm-5 bjj-insta mt-3 mt-sm-0">
       <iframe
         src="https://www.instagram.com/fightclub.bjj/embed"
-        height="480"
+        height="350"
         frameborder="0"
-        scrolling="no"
+        scrolling="yes"
         allowtransparency="true"
         style="border: none; overflow: hidden;"
       ></iframe>
