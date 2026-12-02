@@ -10,13 +10,9 @@ _styles: >
   }
   .bjj-columns {
     display: grid;
-    grid-template-columns: 2fr 3fr 2fr;
+    grid-template-columns: 1fr 1fr;
     column-gap: 2rem;
     align-items: start;
-  }
-  .bjj-columns .bjj-text {
-    padding-left: 16.67%;
-    padding-right: 16.67%;
   }
   .bjj-title {
     font-size: 1.25rem;
@@ -29,27 +25,30 @@ _styles: >
     color: var(--global-text-color);
     margin-bottom: 0.75rem;
   }
+  .bjj-insta img {
+    margin-top: 1.5rem;
+  }
   @media (max-width: 768px) {
     .bjj-columns {
       grid-template-columns: 1fr;
       row-gap: 1.5rem;
     }
-    .bjj-columns .bjj-text {
-      padding-left: 0;
-      padding-right: 0;
-    }
   }
 ---
 
 <div class="bjj-columns">
-  <div>
-    {% include figure.liquid path="assets/img/euros2026.jpg" class="img-fluid" %}
-  </div>
   <div class="bjj-text">
     <h3 class="bjj-title">Come train with us!</h3>
-    <p>Every Friday 18:00.</p>
+    <p> BJJ Competition training for women* </p>
+    <p>⏱️: Every Friday 18:00-19:00</p>
+    <p>📍: Fenriz Gym Berlin</p>
+    <p> A free training session focused on competition prep, from beginners to advanced. We work on both the physical and the mental game. </p>
+    <h3 class="bjj-title">...or join us for the events...</h3>
+    <p> The gym hosts seminars, workshops, and fight events, for Brazilian Jiujitsu and other martial arts. You will probably see us around in other gyms for women*'s open mats and classes as well! </p>
+    <h3 class="bjj-title">...or book us for some fun!</h3>
+    <p> Some of us are athletes and coaches who can offer BJJ seminars and private trainings. Some are experienced in awareness and safety especially in nightlife. Some can DJ and some know a lot about nutrition and working-out. Get in touch and we can always come up with something fun together! 💃</p>
   </div>
-  <div>
+  <div class="bjj-insta">
     <iframe
       src="https://www.instagram.com/fightclub.bjj/embed"
       height="480"
@@ -58,5 +57,6 @@ _styles: >
       allowtransparency="true"
       style="width: 100%; max-width: 400px; border: none; overflow: hidden; display: block; margin: 0 auto;"
     ></iframe>
+    {% include figure.liquid path="assets/img/euros2026.jpg" class="img-fluid" %}
   </div>
 </div>
