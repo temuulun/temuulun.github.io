@@ -10,7 +10,7 @@ _styles: >
   }
   .bjj-columns {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 6fr 4fr;
     column-gap: 2rem;
     align-items: start;
     max-width: 700px;
