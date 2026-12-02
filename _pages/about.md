@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: PhD student in Economics at <a href= 'https://www.diw.de/' target='_blank'>DIW Berlin</a>  & <a href='https://www.tu.berlin/en/wm' target='_blank'>TU Berlin</a>
+subtitle: Research Associate at <a href='https://www.zew.de/' target='_blank'>ZEW Mannheim</a> <br> PhD student in Economics at <a href= 'https://www.diw.de/' target='_blank'>DIW Berlin</a>  & <a href='https://www.tu.berlin/en/wm' target='_blank'>TU Berlin</a>
 social: false
 
 profile:
