@@ -8,17 +8,9 @@ _styles: >
   .post-description {
     display: none;
   }
-  .bjj-columns {
-    display: grid;
-    grid-template-columns: 6fr 4fr;
-    column-gap: 2rem;
-    align-items: start;
+  .bjj-wrap {
     max-width: 700px;
     margin: 0 auto;
-  }
-  .bjj-pic,
-  .bjj-extra {
-    margin-top: 1.5rem;
   }
   .bjj-title {
     font-size: 1.25rem;
@@ -39,16 +31,11 @@ _styles: >
     display: block;
     margin: 0 auto;
   }
-  @media (max-width: 768px) {
-    .bjj-columns {
-      grid-template-columns: 1fr;
-    }
-  }
 ---
 
-<div class="bjj-columns">
-  <div class="bjj-col-left">
-    <div class="bjj-text">
+<div class="bjj-wrap">
+  <div class="row justify-content-sm-center">
+    <div class="col-sm-7 bjj-text">
       <h3 class="bjj-title">Come train with us!</h3>
       <p> BJJ Competition training for women* </p>
       <p>⏱️: Every Friday 18:00-19:00</p>
@@ -57,12 +44,7 @@ _styles: >
       <h3 class="bjj-title">...or join us for the events...</h3>
       <p> The gym hosts seminars, workshops, and fight events, for Brazilian Jiujitsu and other martial arts. You will probably see us around in other gyms for women*'s open mats and classes as well! </p>
     </div>
-    <div class="bjj-pic">
-      {% include figure.liquid path="assets/img/euros2026.jpg" class="img-fluid" %}
-    </div>
-  </div>
-  <div class="bjj-col-right">
-    <div class="bjj-insta">
+    <div class="col-sm-5 bjj-insta mt-3 mt-sm-0">
       <iframe
         src="https://www.instagram.com/fightclub.bjj/embed"
         height="480"
@@ -72,7 +54,13 @@ _styles: >
         style="border: none; overflow: hidden;"
       ></iframe>
     </div>
-    <div class="bjj-extra">
+  </div>
+
+  <div class="row justify-content-sm-center align-items-start mt-4">
+    <div class="col-sm-5 bjj-pic">
+      {% include figure.liquid path="assets/img/euros2026.jpg" class="img-fluid" %}
+    </div>
+    <div class="col-sm-7 bjj-extra mt-3 mt-sm-0">
       <h3 class="bjj-title">...or book us for some fun!</h3>
       <p> Some of us are athletes and coaches who can offer BJJ seminars and private trainings. Some are experienced in awareness and safety especially in nightlife. Some can DJ and some know a lot about nutrition and working-out. Get in touch and we can always come up with something fun together! 💃</p>
     </div>
