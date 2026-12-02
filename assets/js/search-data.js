@@ -30,6 +30,13 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/gallery/";
               },
+            },{id: "dropdown-bjj-lt-3",
+              title: "BJJ &lt;3",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/bjj/";
+              },
             },{id: "photography-chair-piles",
           title: 'Chair Piles',
           description: "Rain falls, snow melts, and chairs pile up. Take a look at the Instagram archive.",
