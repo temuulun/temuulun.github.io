@@ -34,7 +34,7 @@ _styles: >
 ---
 
 <div class="bjj-wrap">
-  <div class="row justify-content-sm-center">
+  <div class="row justify-content-sm-center align-items-start">
     <div class="col-sm-7 bjj-text">
       <h3 class="bjj-title">Come train with us!</h3>
       <p> BJJ Competition training for women* </p>
