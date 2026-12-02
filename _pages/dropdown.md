@@ -7,4 +7,6 @@ dropdown: true
 children:
   - title: Gallery
     permalink: /gallery/
+  - title: "BJJ <3"
+    permalink: /bjj/
 ---
