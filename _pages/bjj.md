@@ -14,7 +14,7 @@ _styles: >
     column-gap: 2rem;
     row-gap: 1.5rem;
     align-items: start;
-    max-width: 960px;
+    max-width: 700px;
     margin: 0 auto;
   }
   .bjj-title {
@@ -50,6 +50,8 @@ _styles: >
     <p>⏱️: Every Friday 18:00-19:00</p>
     <p>📍: Fenriz Gym Berlin</p>
     <p> A free training session focused on competition prep, from beginners to advanced. We work on both the physical and the mental game. </p>
+    <h3 class="bjj-title">...or join us for the events...</h3>
+    <p> The gym hosts seminars, workshops, and fight events, for Brazilian Jiujitsu and other martial arts. You will probably see us around in other gyms for women*'s open mats and classes as well! </p>
   </div>
   <div class="bjj-insta">
     <iframe
@@ -65,8 +67,6 @@ _styles: >
     {% include figure.liquid path="assets/img/euros2026.jpg" class="img-fluid" %}
   </div>
   <div class="bjj-extra">
-    <h3 class="bjj-title">...or join us for the events...</h3>
-    <p> The gym hosts seminars, workshops, and fight events, for Brazilian Jiujitsu and other martial arts. You will probably see us around in other gyms for women*'s open mats and classes as well! </p>
     <h3 class="bjj-title">...or book us for some fun!</h3>
     <p> Some of us are athletes and coaches who can offer BJJ seminars and private trainings. Some are experienced in awareness and safety especially in nightlife. Some can DJ and some know a lot about nutrition and working-out. Get in touch and we can always come up with something fun together! 💃</p>
   </div>
