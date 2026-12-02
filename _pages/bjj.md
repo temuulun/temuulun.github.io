@@ -49,7 +49,7 @@ _styles: >
         src="https://www.instagram.com/fightclub.bjj/embed"
         height="350"
         frameborder="0"
-        scrolling="yes"
+        scrolling="no"
         allowtransparency="true"
         style="border: none; overflow: hidden;"
       ></iframe>
