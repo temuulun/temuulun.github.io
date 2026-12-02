@@ -13,6 +13,8 @@ _styles: >
     grid-template-columns: 1fr 1fr;
     column-gap: 2rem;
     align-items: start;
+    max-width: 700px;
+    margin: 0 auto;
   }
   .bjj-title {
     font-size: 1.25rem;
@@ -26,7 +28,10 @@ _styles: >
     margin-bottom: 0.75rem;
   }
   .bjj-insta img {
-    margin-top: 1.5rem;
+    max-width: 400px;
+    width: 100%;
+    display: block;
+    margin: 1.5rem auto 0;
   }
   @media (max-width: 768px) {
     .bjj-columns {
